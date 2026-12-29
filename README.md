@@ -1,4 +1,4 @@
-# Hanasi - Lightweight & Minimalist Browser
+# Hanasi - For Lightweight & YouTube PIP Mode
 
 Windows 환경에서 메모리와 CPU 점유율을 최소화하고, YouTube PiP 및 실시간 자막에 최적화된 초경량 미니멀 웹 브라우저입니다.
 PS.개발자 본인이 쓰려고 만든 브라우저라 제 입맛대로 만들었습니다.
