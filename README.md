@@ -1,5 +1,5 @@
 
-# Hanasi - For Lightweight & YouTube PIP Mode
+# Hanasi - Lightweight & YouTube PIP Mode
 <img width="512" height="512" alt="forpip" src="https://github.com/user-attachments/assets/69e5c0ae-605d-4459-a124-57f7c91ee015" />
 
 Windows 환경에서 메모리와 CPU 점유율을 최소화하고, YouTube PiP 및 실시간 자막에 최적화된 초경량 미니멀 웹 브라우저입니다.
